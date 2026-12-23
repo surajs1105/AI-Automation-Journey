@@ -1,0 +1,20 @@
+Delete 25 using its inorder successor.
+
+Original:
+             45
+           /    \\
+         25      65
+        /  \\    /  \\
+      15   35  55   75
+
+The inorder successor of 25 is 35 (the minimum in its right subtree).
+Replace 25 with 35, then remove the original 35 node.
+
+Result:
+             45
+           /    \\
+         35      65
+        /       /  \\
+      15       55   75
+
+Inorder verification: 15, 35, 45, 55, 65, 75.

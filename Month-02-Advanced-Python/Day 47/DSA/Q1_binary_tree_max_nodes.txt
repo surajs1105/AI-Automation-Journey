@@ -1,0 +1,5 @@
+Height = 4, root at level 0.
+Maximum nodes = 2^(h+1) - 1
+              = 2^5 - 1
+              = 31 nodes.
+Answer: 31.
