@@ -1,1 +1,0 @@
-Edges in a non-empty tree = N-1 = 35-1 = 34 edges.\n

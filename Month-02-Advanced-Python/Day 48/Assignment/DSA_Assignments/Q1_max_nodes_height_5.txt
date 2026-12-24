@@ -1,1 +1,0 @@
-Maximum nodes = 2^(h+1)-1 = 2^6-1 = 63 nodes (root at height 0).\n
