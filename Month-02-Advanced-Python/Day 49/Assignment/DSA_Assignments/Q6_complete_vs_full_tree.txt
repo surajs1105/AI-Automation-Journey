@@ -1,0 +1,1 @@
+No. A complete binary tree may have a last-level node with only one child, while a full binary tree requires every node to have either zero or two children. Therefore a complete tree is not necessarily full.\n

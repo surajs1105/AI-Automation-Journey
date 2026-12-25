@@ -1,0 +1,1 @@
+Edges in a non-empty tree = N-1 = 75-1 = 74 edges.\n
