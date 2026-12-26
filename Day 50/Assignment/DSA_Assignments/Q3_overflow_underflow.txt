@@ -1,0 +1,2 @@
+Stack overflow: attempting to push onto a full fixed-capacity stack.
+Stack underflow: attempting to pop from an empty stack.

@@ -1,0 +1,5 @@
+Create calculator.py, then run:
+git status
+git add calculator.py
+git commit -m "Added calculator program"
+This records the calculator as a separate commit.
