@@ -1,0 +1,5 @@
+print("Hello GitHub!")
+print("I am learning Git and GitHub.")
+print("ASCEND 365 - Day 51")
+print("My first successful GitHub upload!")
+print("Learning Git and GitHub through ASCEND 365.")
