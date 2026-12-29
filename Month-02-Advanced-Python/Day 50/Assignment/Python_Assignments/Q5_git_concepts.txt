@@ -1,0 +1,5 @@
+Git: distributed version control system for tracking file changes.
+GitHub: online platform for hosting Git repositories and collaboration.
+Working directory: files where you edit your project.
+Staging area: selected changes prepared for the next commit.
+Local repository: local Git database containing commits and history.

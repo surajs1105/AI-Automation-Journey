@@ -1,0 +1,5 @@
+Initial stack: [5,10,15,20], top is 20.
+POP removes 20: [5,10,15]
+POP removes 15: [5,10]
+PUSH(25): [5,10,25]
+Answer: [5,10,25]

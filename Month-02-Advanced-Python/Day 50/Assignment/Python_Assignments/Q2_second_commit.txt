@@ -1,0 +1,7 @@
+Modify student.py, for example add a name input feature.
+Then run:
+git status
+git diff
+git add student.py
+git commit -m "Added student name input"
+This creates the second commit.

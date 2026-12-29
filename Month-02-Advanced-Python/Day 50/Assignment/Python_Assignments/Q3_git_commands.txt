@@ -1,0 +1,3 @@
+git status: displays branch and file states.
+git diff: displays unstaged changes compared with the staging area.
+git log --oneline: displays a compact commit history with abbreviated hashes and messages.

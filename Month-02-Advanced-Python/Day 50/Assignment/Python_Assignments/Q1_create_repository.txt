@@ -1,0 +1,6 @@
+Create Student-Management-System and student.py, then run:
+mkdir Student-Management-System
+cd Student-Management-System
+git init
+git add student.py
+git commit -m "Initial commit - added student program"
