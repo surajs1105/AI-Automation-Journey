@@ -74,3 +74,55 @@ By the end of Month 3, I aim to:
 | Day 84 | Month 3 Project and Assessment |
 
 **GATE CS:** Graph Fundamentals and Complexity Analysis
+
+---
+
+## 🛠️ Practical Projects
+
+### Project 1: File Management Automation System
+
+**Expected Features:**
+- Automatically organize files by extension.
+- Create folders based on file categories.
+- Rename multiple files automatically.
+- Identify duplicate files.
+- Generate file organization reports.
+
+**Technologies:** Python, os, pathlib, shutil.
+
+### Project 2: Email & Report Automation
+
+**Expected Features:**
+- Send automated emails using Python.
+- Attach PDF and Excel reports.
+- Configure SMTP settings.
+- Generate automated reports.
+- Schedule email delivery.
+
+**Technologies:** Python, smtplib, email, openpyxl.
+
+### Project 3: Web Scraping Application
+
+**Expected Features:**
+- Extract information from websites.
+- Collect text, links and tables.
+- Handle multiple pages.
+- Store extracted information in CSV.
+- Process and organize collected data.
+
+**Technologies:** Python, Requests, BeautifulSoup, CSV.
+
+### Project 4: Browser Automation System
+
+**Expected Features:**
+- Automate browser navigation.
+- Interact with web elements.
+- Automate form submissions.
+- Perform repetitive browser tasks.
+- Handle exceptions and debugging.
+
+**Technologies:** Python, Selenium, WebDriver.
+
+### Final Month 3 Project: Integrated Automation Solution
+
+Develop an integrated Python automation project combining file management, data processing, web data extraction, report generation and automated email delivery.
