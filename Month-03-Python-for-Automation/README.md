@@ -155,3 +155,24 @@ Develop an integrated Python automation project combining file management, data 
 - IDE: Visual Studio Code
 - Python Environment: Virtual Environment (`.venv`)
 - Version Control: Git and GitHub
+
+## 🎯 GATE CS Preparation
+
+Alongside AI Automation Engineering, I will continue preparing for GATE Computer Science.
+
+### Weekly Topics
+
+| Week | Topics |
+|---|---|
+| Week 9 | Trees Fundamentals |
+| Week 10 | Binary Search Trees & Tree Traversals |
+| Week 11 | Heaps & Hashing |
+| Week 12 | Graph Fundamentals & Complexity Analysis |
+
+### Preparation Strategy
+- Study concepts and important definitions.
+- Solve topic-wise problems.
+- Practice previous-year GATE questions (PYQs).
+- Revise difficult concepts regularly.
+- Track accuracy and identify weak areas.
+
