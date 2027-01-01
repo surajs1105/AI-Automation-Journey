@@ -126,3 +126,32 @@ By the end of Month 3, I aim to:
 ### Final Month 3 Project: Integrated Automation Solution
 
 Develop an integrated Python automation project combining file management, data processing, web data extraction, report generation and automated email delivery.
+
+---
+
+## 💻 Technologies & Tools
+
+| Technology | Purpose |
+|---|---|
+| Python | Core programming language |
+| VS Code | Code editor |
+| PowerShell | Command-line operations |
+| Git & GitHub | Version control |
+| os | Operating system interaction |
+| pathlib | File and directory management |
+| shutil | File operations |
+| CSV | Data processing |
+| openpyxl | Excel automation |
+| JSON | Structured data storage |
+| smtplib | Email automation |
+| Requests | HTTP requests |
+| BeautifulSoup | Web scraping |
+| Selenium | Browser automation |
+| unittest | Automated testing |
+
+### Development Environment
+
+- Operating System: Windows
+- IDE: Visual Studio Code
+- Python Environment: Virtual Environment (`.venv`)
+- Version Control: Git and GitHub
